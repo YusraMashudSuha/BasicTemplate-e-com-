@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopZone</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+  </head>
+  <body>
+    <!-- header part -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#hero">
+          <i class="bi bi-bag-fill"></i> ShopZone
+        </a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#Hero">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#productpart">Products</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#productpart">Categories</a>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+            />
+            <button class="btn btn-warning">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section id="Hero">
+      <div class="container">
+       <div class="bannertxt">
+         <h1 class=" fw-bold">Summer Sale 50% OFF</h1>
+        <p class="lead">Find the best deals on electronics and fashion.</p>
+        <a href="#productpart" class="btn btn-light btn-lg">Shop Now</a>
+       </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+<section id="productpart">
+    <div class="container my-5">
+      <div class="row">
+        <!-- Sidebar -->
+
+        <div class="col-lg-3 d-none d-lg-block">
+          <div class="card">
+            <div class="card-header bg-primary text-white">
+              <h5>Filters</h5>
+            </div>
+
+            <div class="card-body">
+              <h6>Categories</h6>
+
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" />
+                <label class="form-check-label">Electronics</label>
+              </div>
+
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" />
+                <label class="form-check-label">Fashion</label>
+              </div>
+
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" />
+                <label class="form-check-label">Accessories</label>
+              </div>
+
+              <hr />
+
+              <h6>Price Range</h6>
+
+              <input type="range" class="form-range" />
+
+              <p>$0 - $500</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products -->
+
+        <div class="col-lg-9">
+          <div class="row g-4">
+            <!-- Product 1 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Smart Watch</h5>
+                  <p class="text-primary fw-bold">$120</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Smart Watch"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Headphones</h5>
+                  <p class="text-primary fw-bold">$90</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Headphones"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Camera</h5>
+                  <p class="text-primary fw-bold">$450</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Camera"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Backpack</h5>
+                  <p class="text-primary fw-bold">$60</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Backpack"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Laptop</h5>
+                  <p class="text-primary fw-bold">$899</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Laptop"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 6 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="text-primary fw-bold">$110</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Sneakers"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 7 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Speaker</h5>
+                  <p class="text-primary fw-bold">$80</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Speaker"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 8 -->
+
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card h-100 product-card">
+                <img
+                  src="https://via.placeholder.com/300x220"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Keyboard</h5>
+                  <p class="text-primary fw-bold">$45</p>
+                  <button
+                    class="btn btn-primary add-cart"
+                    data-name="Keyboard"
+                    data-bs-toggle="modal"
+                    data-bs-target="#cartModal"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+    <!-- Modal -->
+
+    <div class="modal fade" id="cartModal">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Shopping Cart</h5>
+            <button class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+            <p id="productMessage"></p>
+          </div>
+
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+
+    <footer class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <h4>ShopZone</h4>
+            <p>Your trusted online store.</p>
+          </div>
+
+          <div class="col-md-4">
+            <h4>Quick Links</h4>
+            <ul class="list-unstyled">
+              <li>Home</li>
+              <li>Products</li>
+              <li>Categories</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h4>Contact</h4>
+            <p>Email: info@shopzone.com</p>
+            <p>Phone: +880123456789</p>
+          </div>
+        </div>
+        <hr />
+        <div id="clock-display">00:00:00</div>
+        <div class="footertxt">
+          <p>
+            © 2026 ShopZone. Privacy Policy | Terms of Service
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

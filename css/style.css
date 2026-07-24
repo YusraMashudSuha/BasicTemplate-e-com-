@@ -1,0 +1,75 @@
+/* Common css start  */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+a,
+a:hover {
+    text-decoration: none;
+    display: inline-block;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+/* Common css end  */
+
+
+
+
+
+
+#Hero{
+    background:url(../images/hero.avif);
+    padding:200px 140px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bannertxt{
+    text-align-last: left;
+    color: white;
+}
+.product-card{
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+footer{
+    background:#212529;
+    color:white;
+}
+
+footer ul{
+    padding-left:0;
+}
+
+footer li{
+    list-style:none;
+    margin-bottom:8px;
+}
